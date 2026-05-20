@@ -1,0 +1,48 @@
+{
+  "projects": [
+    {
+      "budget": 123421,
+      "name": "value",
+      "category": {
+        "id": 1,
+        "name": "Infra"
+      },
+      "cost": 0,
+      "services": [],
+      "id": "_CZdj6yCivY"
+    },
+    {
+      "name": "Meu projeto",
+      "budget": 20000,
+      "category": {
+        "id": 2,
+        "name": "Desenvolvimento"
+      },
+      "cost": 8000,
+      "services": [
+        {
+          "name": "Contratar devs",
+          "cost": 8000,
+          "description": "Contratar 2 dev jr",
+          "id": "fdc281c7-3fb2-423d-91dc-f0138176e997"
+        }
+      ],
+      "id": "2qmpyLwJTaY"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Infra"
+    },
+    {
+      "id": "2",
+      "name": "Desenvolvimento"
+    },
+    {
+      "id": "3",
+      "name": "Design"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
